@@ -269,7 +269,7 @@ impl<'a> MacroState<'a> {
             impl TryFrom<#rust_type> for #name {
                 type Error = #error_type;
 
-                fn try_from(inp: #rust_type) -> std::result::Result<Self, Self::Error> {
+                fn try_from(inp: #rust_type) -> std::result::Result<Self, #error_type> {
                     #conversion
                 }
             }
